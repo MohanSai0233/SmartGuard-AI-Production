@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 48">
+  <path d="M24 4 41 11v11c0 10-7 17-17 22C14 39 7 32 7 22V11l17-7Z" fill="#52e0a4"/>
+  <path d="m16 23 6 6 11-13" fill="none" stroke="#10251f" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+  <text x="54" y="31" fill="#f3f7f5" font-family="Arial,sans-serif" font-size="22" font-weight="700">SmartGuard AI</text>
+</svg>

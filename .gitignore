@@ -1,0 +1,39 @@
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# Local databases and uploads
+data/*.db
+data/*.db-shm
+data/*.db-wal
+data/uploads/
+data/videos/*
+!data/videos/.gitkeep
+
+# Generated files
+runs/
+outputs/
+!outputs/.gitkeep
+
+# Git backup
+.git_backup/
+
+# External dataset
+references/SH17dataset/
